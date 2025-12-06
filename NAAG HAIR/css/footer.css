@@ -1,0 +1,14 @@
+.footer-top {
+    background-color: black;
+    color: #818181;
+    padding-bottom: 80px;
+    padding-top: 50px;
+}
+
+.footer-end {
+    display: flex;
+    justify-content: center;
+    color: #717171;
+    background-color: black;
+    padding: 20px 0;
+}

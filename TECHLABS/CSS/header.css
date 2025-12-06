@@ -1,0 +1,23 @@
+#navbarNav {
+    justify-content: flex-end;
+}
+
+.header {
+    position: fixed;
+    z-index: 200;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.header-white {
+    background-color: white;
+}
+
+.nav-link {
+    font-weight: 600;
+}
+
+#navbarNav .navbar-nav {
+    gap: 36px;
+}

@@ -1,0 +1,152 @@
+.section1 {
+    background-color: rgb(0, 0, 0);
+    color: white;
+    padding: 80px 0;
+}
+
+.section1-content {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 250px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.section1-content2 {
+    margin-top: 60px;
+    margin-bottom: 60px;
+    margin-left: 250px;
+    display: flex;
+    align-items: center;
+}
+.right {
+    margin-left: -640px;
+}
+.texte1 {
+    width: 30%;
+}
+
+.texte {
+    width: 50%;
+}
+
+.section3 {
+    background-image: url(../images/cta-hero.png);
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-size: cover;
+    padding: 200px 0;
+    color: white;
+}
+
+.lien2 {
+    padding: 24px 32px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+.lien2:hover {
+    background-color: white;
+    color: black;
+    transition: 1.2s;
+}
+
+.hero {
+    display: block;
+}
+.hero-content {
+    margin: 35px 0;
+}
+
+.section4 {
+    padding: 70px 0;
+    background-color: black;
+    color: white;
+}
+
+.section4-content {
+    margin: 50px 0;
+    margin-left: 250px;
+}
+
+.enfant {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 4px;
+    background-color: #212121;
+    padding: 15px 10px;
+    width: 770px;
+}
+
+.section2 {
+    background-color: black;
+    color: white;
+    padding: 80px 0;
+}
+
+.texte2 {
+    border-left: 4px solid #9D9D9D;
+    padding-left: 15px;
+}
+
+.span2 {
+    color: #F2F2F2;
+}
+
+.span3 {
+    color: #c9c8c8;
+}
+
+.last-section {
+    padding-bottom: 80px;
+    background-color: black;
+    color: white;
+}
+
+.parent{
+    display: flex;
+    align-items: center;
+}
+
+.parent-2 {
+    margin-top: 100px;
+    color: #818181;
+}
+
+.logo2 {
+    width: 50%;
+}
+
+.paragraphe {
+    margin-top: 20px;
+}
+
+.enfant-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    /* margin-left: 100px; */
+}
+
+.enfant-content1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    /* margin-left: 30px; */
+}
+
+.liste4 {
+    list-style: none;
+    /* margin-left: 90px; */
+}
+
+.liste4 li a {
+    text-decoration: none;
+    color: #818181;
+}
+

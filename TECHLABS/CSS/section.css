@@ -1,0 +1,104 @@
+.section3 {
+    padding-top: 300px;
+    padding-bottom: 90px;
+    background-image: url(../IMAGES/first-hero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right bottom;
+    color: white;
+}
+
+.section3-contenu {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 21px;
+}
+
+.section3-texte p {
+    color: #BBCFE7;
+    font-size: 15px;
+    font-weight: 200;
+    line-height: 33px;
+}
+
+.section4 {
+    padding-top: 100px;
+    padding-bottom: 52px;
+}
+
+.section4-contenu {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.section4-contenu p {
+    color: #3E5167;
+}
+
+.texte h6 {
+    margin-bottom: 15px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-dark {
+  background-color: #031933;
+  color: white;
+}
+
+.projets-item {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.projets-item img {
+    border-radius: 12px;
+    width: 587px;
+    height: 357px;
+}
+
+.projets .slick-dots button {
+    background: transparent;
+    border: 1px solid #BBCFE7;
+
+    width: 16px;
+    height: 16px;
+    border-radius: 16px;
+
+    color: transparent;
+} 
+
+.projets .slick-dots .slick-active button {
+    background: #BBCFE7;
+}
+
+.projets .slick-dots {
+    list-style: none;
+    position: absolute;
+    right: -20px;
+    top: 40%;
+}
+
+.projets-details h2 {
+    color: #BBCFE7;
+}
+
+.projets-details a {
+    text-decoration: none;
+    padding: 15px;
+    background-color: #3E5167;
+    color: white;
+    border-radius: 8px;
+}
+
+.projets-details p {
+    line-height: 33px;
+    font-size: 15px;
+    font-weight: 200;
+}
